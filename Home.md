@@ -1,6 +1,6 @@
 Welcome to the lisa.py wiki!
 
-#**[[exploitable]]** : checks if the crash is exploitable
+#**exploitable** : checks if the crash is exploitable
     <!-- run this when the process stops cause of an exception -->
 
     (lisa)exploitable
